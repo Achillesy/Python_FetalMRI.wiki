@@ -1,1 +1,1 @@
-Welcome to the Python_FetalMRI wiki!
+Welcome to the NiftyMIC wiki!
