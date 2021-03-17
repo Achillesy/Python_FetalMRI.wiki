@@ -1,3 +1,4 @@
+```
 usage: niftymic_run_reconstruction_pipeline [-h] [--config CONFIG] [--version]
                                             --filenames FILENAMES
                                             [FILENAMES ...] --filenames-masks
@@ -34,15 +35,20 @@ usage: niftymic_run_reconstruction_pipeline [-h] [--config CONFIG] [--version]
                                             [--interleave INTERLEAVE]
                                             [--s2v-hierarchical]
                                             [--automatic-target-stack AUTOMATIC_TARGET_STACK]
+```
 
-Run reconstruction pipeline including (i) bias field correction, (ii)
-volumetric reconstruction in subject space, (iii) volumetric reconstruction in
-template space, and (iv) some diagnostics to assess the obtained
-reconstruction. Args that start with '--' (eg. --dir-output) can also be set
-in a config file (specified via --config). If an arg is specified in more than
-one place, then commandline values override config file values which override
-defaults.
+Run reconstruction pipeline including 
 
+(i) bias field correction, 
+
+(ii) volumetric reconstruction in subject space, 
+
+(iii) volumetric reconstruction in template space, and 
+
+(iv) some diagnostics to assess the obtained reconstruction. 
+Args that start with '--' (eg. --dir-output) can also be set in a config file (specified via --config). If an arg is specified in more than one place, then commandline values override config file values which override defaults.
+
+```
 optional arguments:
   -h, --help            show this help message and exit
   --config CONFIG       Configuration file in JSON format.
@@ -53,7 +59,7 @@ optional arguments:
                         Paths to NIfTI file image masks (nii.gz, or nii).
   --target-stack TARGET_STACK
                         Choose target stack for reconstruction/pre-processing
-                        (nii.gz, or nii).
+                        (nii.gz, or nii). 指定一个series作为基准
   --suffix-mask SUFFIX_MASK
                         Suffix used to associate a mask with an image. E.g.
                         suffix_mask='_mask' means an existing
@@ -91,7 +97,7 @@ optional arguments:
                         preprocessing. [default: 1]
   --intensity-correction INTENSITY_CORRECTION
                         Turn on/off linear intensity correction step during
-                        data preprocessing. [default: 1]
+                        data preprocessing. [default: 1]  线性强度校正
   --iter-max ITER_MAX   Number of maximum iterations for the numerical solver.
                         [default: 10]
   --two-step-cycles TWO_STEP_CYCLES
@@ -159,5 +165,5 @@ optional arguments:
                         score similar to the one presented in Kainz et al.
                         (2015). is used to estimate the least motion-affected
                         stack as initial reference/target stack. [default: 1]
-
+```
 NiftyMIC version: 0.8.0, Author: Michael Ebner (michael.ebner@kcl.ac.uk)
