@@ -228,8 +228,7 @@ Slices that were rejected during the `niftymic_reconstruct_volume` run are recog
 
 
 #### 确定最佳SRR参数的参数研究
-The optimal choice for reconstruction parameters like the regularization parameter or data loss function can be found by running parameter studies. This includes L-curve studies and direct comparison against a reference volume for various cost functions.
-In case a reference is available, similarity measures are evaluated against this "ground-truth" as well.
+可以通过运行参数研究找到重建参数（如正则化参数或数据丢失函数）的最佳选择。 这包括L-curve研究，并针对各种成本函数直接与参考量进行比较。 如果有参考，则也将针对此 "ground-truth" 评估相似性度量。
 
 Example are:
 ```
