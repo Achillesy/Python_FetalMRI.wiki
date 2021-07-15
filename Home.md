@@ -5,3 +5,4 @@ Welcome to my FetalMRI wiki!
 
 # NiftyMIC
 [虚拟机安装](./niftymic-virtualbox)
+[3D重建命令参数](./reconstruction-pipeline-help)
