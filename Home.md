@@ -4,4 +4,4 @@ Welcome to my FetalMRI wiki!
 [ReadMe 翻译](./monaifbs-readme)
 
 # NiftyMIC
-[虚拟机](https://github.com/Achillesy/Python_FetalMRI/wiki/niftymic-virtualbox)
+[虚拟机安装](./niftymic-virtualbox)
