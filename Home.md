@@ -6,7 +6,7 @@ Welcome to my FetalMRI wiki!
 # NiftyMIC
 [ReadMe 翻译](./niftymic-readme)
 
-[本地安装](./niftymic-install)
+[本地安装](./niftymic-installation)
 
 [虚拟机安装](./niftymic-virtualbox)
 
