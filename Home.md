@@ -12,6 +12,8 @@ Welcome to my FetalMRI wiki!
 
 ![\Large c=-2\text{W}_{-1}\left(-\frac{1}{2e^{\frac{1}{2}}}\right)-1](https://latex.codecogs.com/svg.image?c=-2\text{W}_{-1}\left(-\frac{1}{2e^{\frac{1}{2}}}\right)-1)
 
+Lambert W Function
+
 ![\Large \alpha \approx \frac{2.512862}{R}](https://latex.codecogs.com/svg.image?\alpha&space;\approx&space;\frac{2.512862}{R})
 
 ![\Large \int_{0}^{R}e^{-\delta*x^2}dx = \frac{R}{2}](https://latex.codecogs.com/svg.image?\int_{0}^{R}e^{-\delta*x^2}dx&space;=&space;\frac{R}{2})
