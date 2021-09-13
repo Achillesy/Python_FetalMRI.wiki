@@ -33,3 +33,20 @@ Lambert W Function
 [虚拟机安装](./niftymic-virtualbox)
 
 [3D重建命令参数](./reconstruction-pipeline-help)
+
+# UNet
+## import instance.csv from FetalMRIsqlite3.db
+```
+SELECT * FROM instance
+ORDER BY PseudoAcc, SeriesNumber, InstanceNumber
+```
+## import marked_state2.csv from FetalMRIsqlite3.db
+```
+SELECT * FROM instance
+WHERE State=2
+ORDER BY PseudoAcc, SeriesNumber, InstanceNumber
+```
+## resize, flip left-right, flip up-down, rotate 90
+```
+state2_augmentation.ipynb
+```
