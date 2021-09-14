@@ -42,12 +42,12 @@ Lambert W Function
 [3D重建命令参数](./reconstruction-pipeline-help)
 
 # UNet
-## import instance.csv from FetalMRIsqlite3.db
+## export instance.csv from FetalMRIsqlite3.db
 ```
 SELECT * FROM instance
 ORDER BY PseudoAcc, SeriesNumber, InstanceNumber
 ```
-## import marked_state2.csv from FetalMRIsqlite3.db
+## export marked_state2.csv from FetalMRIsqlite3.db
 ```
 SELECT * FROM instance
 WHERE State=2
