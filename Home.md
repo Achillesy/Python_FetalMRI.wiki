@@ -20,13 +20,13 @@ Welcome to my FetalMRI wiki!
 
 Lambert W Function
 
-![\Large \alpha \approx \frac{2.512862}{R}](https://latex.codecogs.com/svg.image?\alpha&space;\approx&space;\frac{2.512862}{R})
+![\Large \alpha \approx \frac{2.512862}{R}](https://latex.codecogs.com/svg.image?\alpha&space;\approx&space;\frac{9.3467}{R})
 
 ![\Large \int_{0}^{R}f_3(x)dx = \int_{0}^{R}e^{-\delta*x^2}dx \approx \int_{0}^{\infty}e^{-\delta*x^2}dx = \frac{1}{2}\sqrt{\frac{\pi}{\delta}}](https://latex.codecogs.com/svg.image?\int_{0}^{R}f_3(x)dx&space;=&space;\int_{0}^{R}e^{-\delta*x^2}dx&space;\approx&space;\int_{0}^{\infty}e^{-\delta*x^2}dx&space;=&space;\frac{1}{2}\sqrt{\frac{\pi}{\delta}})
 
 ![\Large \frac{1}{2} \sqrt{\frac{\pi}{\delta}} \approx \frac{R}{2}](https://latex.codecogs.com/svg.image?\frac{1}{2}&space;\sqrt{\frac{\pi}{\delta}}&space;\approx&space;\frac{R}{2})
 
-![\Large \delta \approx \frac{\pi}{R^2}](https://latex.codecogs.com/svg.image?\delta&space;\approx&space;\frac{\pi}{R^2})
+![\Large \delta \approx \frac{\pi}{R^2}](https://latex.codecogs.com/svg.image?\delta&space;\approx&space;\frac{4\pi}{R^2})
 
 
 # MONAIfbs
