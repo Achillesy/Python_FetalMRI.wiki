@@ -55,5 +55,5 @@ ORDER BY PseudoAcc, SeriesNumber, InstanceNumber
 ```
 ## resize, flip left-right, flip up-down, rotate 90
 ```
-state2_augmentation.ipynb
+/v5/state2_augmentation.ipynb
 ```
